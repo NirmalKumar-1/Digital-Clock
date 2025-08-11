@@ -11,6 +11,16 @@ body {
     min-height: 100vh;
     background: #2f363e;
 }
+#heading {
+    display: block;
+    font-family: 'Great Vibes';
+    position: absolute;
+    top: 10px;
+    background: linear-gradient(120deg, #ff2972, #fee800, #04fc43);
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    letter-spacing: 5px;
+}
 #clock {
     display: flex;
     justify-content: center;
